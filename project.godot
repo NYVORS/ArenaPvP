@@ -1,0 +1,31 @@
+; Engine configuration file.
+; Proyecto v2 para Godot 4.x (Mobile Renderer - Android / iOS / PC).
+
+config_version=5
+
+[application]
+
+config/name="Duelo 3D - Prototipo v2"
+config/description="Prototipo movil 3D de combate VS IA con camara estable, cooldowns exactos (J 1s / ESQ 3s / K 3.5s / L 5s), VFX, animaciones, SFX procedural y selector de calidad grafica."
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.2", "Mobile")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/handheld/orientation=4
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+pointing/emulate_mouse_from_touch=true
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+textures/vram_compression/import_etc2_astc=true
+scaling_3d/scale=0.85
