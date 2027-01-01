@@ -1,0 +1,19 @@
+# Godot 4 cache & imports
+.godot/
+.import/
+*.translation
+*.ctex
+
+# Exports & builds (subir APK por GitHub Releases, no al historial git)
+export_presets.cfg
+*.apk
+*.aab
+*.pck
+*.ipa
+builds/
+android/build/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.tmp
