@@ -4,8 +4,7 @@
 *.translation
 *.ctex
 
-# Exports & builds (subir APK por GitHub Releases, no al historial git)
-export_presets.cfg
+# Builds locales (los APK se publican en GitHub Releases)
 *.apk
 *.aab
 *.pck
@@ -13,7 +12,11 @@ export_presets.cfg
 builds/
 android/build/
 
-# OS & editor junk
+# Claves privadas (NUNCA subir al repo)
+*.keystore
+*.jks
+
+# Basura del sistema y editor
 .DS_Store
 Thumbs.db
 *.tmp
